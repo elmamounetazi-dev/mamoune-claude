@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "upwork-proposal",
+  "version": "1.0.0",
+  "description": "Write a high-converting Upwork proposal for a job post the user provides. Use when the user pastes an Upwork job description, says \"write me an upwork proposal\", \"draft a proposal for this job\", \"help me apply to this upwork job\", or shares a job link and asks for a cover letter.",
+  "author": {
+    "name": "Claude 1"
+  },
+  "skills": [
+    "./"
+  ]
+}

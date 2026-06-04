@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "setup-codex-precheck",
+  "version": "1.0.0",
+  "description": "Install the codex pre-edit \"double-check\" hook into the current project \u2014 a PreToolUse hook that asks the codex CLI to review every Edit/Write/MultiEdit before it is written, blocking risky changes. Checks prerequisites (codex, python3, codex login) and installs anything missing, idempotently. Use when the user wants to \"set up the codex check\", \"install the codex double-check / pre-check / review hook\", \"make Claude check with codex before editing\", or \"add the codex gate to this project\".",
+  "author": {
+    "name": "Claude 1"
+  },
+  "skills": [
+    "./"
+  ]
+}

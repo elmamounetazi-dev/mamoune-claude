@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "instantly-campaign",
+  "version": "1.0.0",
+  "description": "Create a new Instantly cold-email campaign in the proven 5-email structure of the user's top-performing campaign (~16% reply rate). Use when the user wants to launch a new outbound campaign, write a cold email sequence, create an Instantly campaign, draft outreach for a new service or niche, or set up a sales sequence.",
+  "author": {
+    "name": "Claude 1"
+  },
+  "skills": [
+    "./"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "build-premium-website",
+  "version": "1.0.0",
+  "description": "Build a premium, animated marketing website (React + Vite + Tailwind + GSAP) for any industry. Use when the user asks to \"build a website\", \"make a landing page for [business]\", \"build a marketing site\", or wants a high-end animated company website. Adapts color, copy, services, and signature animation to the industry.",
+  "author": {
+    "name": "Claude 1"
+  },
+  "skills": [
+    "./"
+  ]
+}

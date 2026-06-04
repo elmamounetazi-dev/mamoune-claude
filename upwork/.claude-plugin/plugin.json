@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "upwork",
+  "version": "1.0.0",
+  "description": "Audit and rewrite Upwork freelancer profiles using patterns from Top Rated Plus / Expert Vetted top earners. Use when the user wants to improve their Upwork profile, headline, title, bio, overview, specialized profile, project catalog, gig description, skills tags, testimonial, employment history, or job proposal. Triggers on \"upwork\", \"freelancer profile\", \"improve my headline\", \"rewrite my bio\", \"profile overview\", \"project catalog\", \"fix my upwork\".",
+  "author": {
+    "name": "Claude 1"
+  },
+  "skills": [
+    "./"
+  ]
+}

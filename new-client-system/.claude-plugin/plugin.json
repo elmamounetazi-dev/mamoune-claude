@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "new-client-system",
+  "version": "1.0.0",
+  "description": "Scaffold a new client's full stack \u2014 Next.js 16 frontend dashboard + Trigger.dev backend worker \u2014 from the Shiney automations template. Use when the user says \"new client\", \"onboard a client\", \"scaffold a client system\", \"set up <client-name>\", or wants to start a fresh frontend+backend project styled and structured like the Shiney automations dashboard. Produces structure only; no automations are scaffolded \u2014 those are added later.",
+  "author": {
+    "name": "Claude 1"
+  },
+  "skills": [
+    "./"
+  ]
+}
